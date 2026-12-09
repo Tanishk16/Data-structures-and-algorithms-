@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0040-combination-sum-ii](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0040-combination-sum-ii) |
 | [0200-number-of-islands](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0200-number-of-islands) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0540-single-element-in-a-sorted-array) |
 | [1254-number-of-closed-islands](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/1254-number-of-closed-islands) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0540-single-element-in-a-sorted-array](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0540-single-element-in-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Sorting
