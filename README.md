@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0540-single-element-in-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -154,4 +155,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/3882-minimum-xor-path-in-a-grid) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
