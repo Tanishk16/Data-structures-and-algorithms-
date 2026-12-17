@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0035-search-insert-position) |
 | [0040-combination-sum-ii](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0040-combination-sum-ii) |
 | [0200-number-of-islands](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0200-number-of-islands) |
+| [0410-split-array-largest-sum](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0540-single-element-in-a-sorted-array) |
 | [1254-number-of-closed-islands](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/1254-number-of-closed-islands) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -64,11 +65,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0032-longest-valid-parentheses) |
+| [0410-split-array-largest-sum](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0678-valid-parenthesis-string) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Greedy
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -88,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0035-search-insert-position) |
 | [0278-first-bad-version](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0278-first-bad-version) |
+| [0410-split-array-largest-sum](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0540-single-element-in-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -159,4 +163,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0278-first-bad-version) |
+## Prefix Sum
+|  |
+| ------- |
+| [0410-split-array-largest-sum](https://github.com/Tanishk16/Data-structures-and-algorithms-/tree/master/0410-split-array-largest-sum) |
 <!---LeetCode Topics End-->
